@@ -1,8 +1,8 @@
-### Hello, welcome to my GitHub profile
+### Hi, I'm Robert 👋
 
-Here are a few things that describe me:
+I'm a senior software engineer based in Montreal. I work on the checkout team at [Shopify](https://www.shopify.com/).
 
-- 💼&nbsp;&nbsp; I'm currently working full-time at [Basedash](https://www.basedash.com/) as a full-stack developer
-- 📝&nbsp;&nbsp; I've got a web development blog that I no longer actively write on at [robertcooper.me](https://www.robertcooper.me/)
-- 💬&nbsp;&nbsp; The two social platforms I'm active on are [Twitter](https://twitter.com/RobertCooper_RC) and [LinkedIn](https://www.linkedin.com/in/robert-cooper/), where I mostly post about web development. Feel free to connect and reach out to me there.
-- 🎾&nbsp;&nbsp; Outside of coding, I like to play tennis/pickleball, build things around the house, and bike with my dog
+- 💼 I spent five years at [Basedash](https://www.basedash.com/), where I was the first engineering hire.
+- 📝 I write about web development and side projects at [robertcooper.me](https://robertcooper.me/#writing). My latest post is about [why I built Ledgr, my own personal finance app](https://robertcooper.me/post/personal-finance-app).
+- 🐕 When I'm away from the keyboard, I'm usually outside with my dog, Buddy.
+- 💬 You can find me on [X](https://x.com/RobertCooper_RC) or [LinkedIn](https://www.linkedin.com/in/robert-cooper/).
